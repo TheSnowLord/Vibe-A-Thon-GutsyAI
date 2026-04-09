@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 15 10% 6%;
+    --foreground: 30 20% 92%;
+
+    --card: 15 8% 10%;
+    --card-foreground: 30 20% 92%;
+
+    --popover: 15 8% 10%;
+    --popover-foreground: 30 20% 92%;
+
+    --primary: 24 95% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 15 8% 16%;
+    --secondary-foreground: 30 15% 80%;
+
+    --muted: 15 6% 14%;
+    --muted-foreground: 20 10% 50%;
+
+    --accent: 4 80% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 15 8% 18%;
+    --input: 15 8% 18%;
+    --ring: 24 95% 53%;
+
+    --radius: 0.75rem;
+
+    --spice-low: 45 90% 55%;
+    --spice-mid: 24 95% 53%;
+    --spice-high: 4 80% 50%;
+    --spice-extreme: 0 85% 45%;
+
+    --gradient-spice: linear-gradient(135deg, hsl(24 95% 53%), hsl(4 80% 50%));
+    --gradient-card: linear-gradient(145deg, hsl(15 8% 12%), hsl(15 8% 8%));
+    --gradient-hero: linear-gradient(180deg, hsl(15 10% 8%) 0%, hsl(15 10% 4%) 100%);
+
+    --shadow-glow: 0 0 40px -10px hsl(24 95% 53% / 0.3);
+    --shadow-card: 0 8px 32px -8px hsl(0 0% 0% / 0.5);
+
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --sidebar-background: 15 8% 10%;
+    --sidebar-foreground: 30 20% 92%;
+    --sidebar-primary: 24 95% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 15 8% 16%;
+    --sidebar-accent-foreground: 30 20% 92%;
+    --sidebar-border: 15 8% 18%;
+    --sidebar-ring: 24 95% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-spice {
+    background: var(--gradient-spice);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-spice {
+    background: var(--gradient-spice);
+  }
+
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .glass {
+    backdrop-filter: blur(16px);
+    background: hsl(15 8% 10% / 0.7);
+    border: 1px solid hsl(15 8% 20% / 0.5);
+  }
+}
